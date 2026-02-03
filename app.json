@@ -1,4 +1,14 @@
 {
   "name": "react-native-expo-with-typescript",
-  "slug": "react-native-expo-with-typescript"
+  "slug": "react-native-expo-with-typescript",
+  "extra": {
+    "eas": {
+      "projectId": "ec607dda-6c40-43d6-946b-60f1290cbb37"
+    }
+  },
+  "expo": {
+    "android": {
+      "package": "com.ruslan405.reactnativeexpowithtypescript"
+    }
+  }
 }
